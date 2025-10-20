@@ -1,0 +1,329 @@
+﻿@using System.Security.Claims
+@using Humanizer
+@using StarEventsTicketing.Models.Entities
+@model StarEventsTicketing.Models.ViewModels.DashboardViewModel
+
+@{
+    ViewData["Title"] = "Dashboard";
+    var userGreeting = User.FindFirst(ClaimTypes.Name)?.Value ?? "User";
+}
+
+<div class="container-fluid">
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <h1 class="h3 mb-1">Welcome back, @userGreeting!</h1>
+                    <p class="text-muted mb-0">Here's what's happening with your events and bookings.</p>
+                </div>
+                <div class="text-end">
+                    <span class="badge bg-@(Model.IsAdmin ? "danger" : Model.IsOrganizer ? "warning" : "success") fs-6">
+                        @Model.UserRole
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row mb-4">
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-primary shadow h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
+                                Upcoming Events
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">@Model.TotalUpcomingEvents</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-calendar-alt fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-success shadow h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-success text-uppercase mb-1">
+                                My Bookings
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">@Model.TotalBookings</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-ticket-alt fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @if (Model.IsOrganizer)
+        {
+            <div class="col-xl-3 col-md-6 mb-4">
+                <div class="card border-left-info shadow h-100 py-2">
+                    <div class="card-body">
+                        <div class="row no-gutters align-items-center">
+                            <div class="col mr-2">
+                                <div class="text-xs font-weight-bold text-info text-uppercase mb-1">
+                                    My Events
+                                </div>
+                                <div class="h5 mb-0 font-weight-bold text-gray-800">@Model.TotalMyEvents</div>
+                            </div>
+                            <div class="col-auto">
+                                <i class="fas fa-list-alt fa-2x text-gray-300"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-warning shadow h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-warning text-uppercase mb-1">
+                                Pending Bookings
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">@Model.PendingBookings</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-clock fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-6 mb-4">
+            <div class="card shadow">
+                <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+                    <h6 class="m-0 font-weight-bold text-primary">
+                        <i class="fas fa-ticket-alt me-2"></i>Recent Bookings
+                    </h6>
+                    <a href="@Url.Action("MyBookings", "Bookings")" class="btn btn-sm btn-outline-primary">View All</a>
+                </div>
+                <div class="card-body">
+                    @if (Model.RecentBookings.Any())
+                    {
+                        <div class="list-group list-group-flush">
+                            @foreach (var booking in Model.RecentBookings.Take(5))
+                            {
+                                <div class="list-group-item d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h6 class="mb-1">@booking.Event?.Title</h6>
+                                        <small class="text-muted">
+                                            @booking.BookingReference • @booking.Quantity tickets • @booking.FinalAmount.ToString("C2")
+                                        </small>
+                                    </div>
+                                    <span class="badge bg-@(booking.Status == BookingStatus.Confirmed ? "success" :
+                                                                                                   booking.Status == BookingStatus.Pending ? "warning" : "danger")">
+                                @booking.Status
+                            </span>
+                        </div>
+                                                }
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="text-center py-4">
+                            <i class="fas fa-ticket-alt fa-2x text-muted mb-3"></i>
+                            <p class="text-muted mb-0">No bookings yet</p>
+                            <a href="@Url.Action("Index", "Events")" class="btn btn-primary btn-sm mt-2">
+                                Browse Events
+                            </a>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6 mb-4">
+            <div class="card shadow">
+                <div class="card-header bg-white py-3">
+                    <h6 class="m-0 font-weight-bold text-primary">
+                        <i class="fas fa-bolt me-2"></i>Quick Actions
+                    </h6>
+                </div>
+                <div class="card-body">
+                    <div class="row g-3">
+                        @if (Model.IsCustomer)
+                        {
+                            <div class="col-md-6">
+                                <a href="@Url.Action("Index", "Events")" class="btn btn-outline-primary w-100 h-100 text-start">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-search fa-2x me-3"></i>
+                                        <div>
+                                            <strong>Browse Events</strong>
+                                            <small class="d-block text-muted">Find events to attend</small>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a href="@Url.Action("MyBookings", "Bookings")" class="btn btn-outline-success w-100 h-100 text-start">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-ticket-alt fa-2x me-3"></i>
+                                        <div>
+                                            <strong>My Bookings</strong>
+                                            <small class="d-block text-muted">View your tickets</small>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        }
+
+                        @if (Model.IsOrganizer)
+                        {
+                            <div class="col-md-6">
+                                <a href="@Url.Action("Create", "Events")" class="btn btn-outline-info w-100 h-100 text-start">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-plus-circle fa-2x me-3"></i>
+                                        <div>
+                                            <strong>Create Event</strong>
+                                            <small class="d-block text-muted">Organize new event</small>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a href="@Url.Action("MyEvents", "Events")" class="btn btn-outline-warning w-100 h-100 text-start">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-list-alt fa-2x me-3"></i>
+                                        <div>
+                                            <strong>My Events</strong>
+                                            <small class="d-block text-muted">Manage your events</small>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        }
+
+                        @if (Model.IsAdmin)
+                        {
+                            <div class="col-md-6">
+                                <a href="@Url.Action("Dashboard", "Admin")" class="btn btn-outline-danger w-100 h-100 text-start">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-cogs fa-2x me-3"></i>
+                                        <div>
+                                            <strong>Admin Panel</strong>
+                                            <small class="d-block text-muted">System management</small>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-md-6">
+                                <a href="@Url.Action("Users", "Admin")" class="btn btn-outline-secondary w-100 h-100 text-start">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-users fa-2x me-3"></i>
+                                        <div>
+                                            <strong>User Management</strong>
+                                            <small class="d-block text-muted">Manage users</small>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        }
+
+                        <div class="col-md-6">
+                            <a href="@Url.Action("Profile", "Account")" class="btn btn-outline-dark w-100 h-100 text-start">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-user fa-2x me-3"></i>
+                                    <div>
+                                        <strong>My Profile</strong>
+                                        <small class="d-block text-muted">Update account</small>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-12">
+            <div class="card shadow">
+                <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+                    <h6 class="m-0 font-weight-bold text-primary">
+                        <i class="fas fa-calendar-alt me-2"></i>Upcoming Events
+                    </h6>
+                    <a href="@Url.Action("Index", "Events")" class="btn btn-sm btn-outline-primary">View All</a>
+                </div>
+                <div class="card-body">
+                    @if (Model.UpcomingEvents.Any())
+                    {
+                        <div class="row g-3">
+                            @foreach (var eventItem in Model.UpcomingEvents.Take(4))
+                            {
+                                <div class="col-md-6 col-lg-3">
+                                    <div class="card h-100">
+                                        <img src="https://via.placeholder.com/300x150/6c757d/ffffff?text=@Uri.EscapeDataString(eventItem.Title)"
+                                             class="card-img-top" alt="@eventItem.Title" style="height: 120px; object-fit: cover;">
+                                        <div class="card-body">
+                                            <h6 class="card-title">@eventItem.Title.Truncate(30)</h6>
+                                            <p class="card-text small text-muted mb-2">
+                                                <i class="fas fa-map-marker-alt me-1"></i>@eventItem.Venue
+                                            </p>
+                                            <p class="card-text small text-muted mb-2">
+                                                <i class="fas fa-calendar me-1"></i>@eventItem.EventDate.ToString("MMM dd")
+                                            </p>
+                                            <div class="d-grid">
+                                                <a href="@Url.Action("Details", "Events", new { id = eventItem.Id })"
+                                                   class="btn btn-sm btn-outline-primary">View Details</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="text-center py-4">
+                            <i class="fas fa-calendar-times fa-2x text-muted mb-3"></i>
+                            <p class="text-muted mb-0">No upcoming events</p>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Styles {
+    <style>
+        .border-left-primary {
+            border-left: 4px solid #4e73df !important;
+        }
+
+        .border-left-success {
+            border-left: 4px solid #1cc88a !important;
+        }
+
+        .border-left-info {
+            border-left: 4px solid #36b9cc !important;
+        }
+
+        .border-left-warning {
+            border-left: 4px solid #f6c23e !important;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            transition: transform 0.2s ease;
+        }
+
+        .btn-action {
+            min-height: 80px;
+            display: flex;
+            align-items: center;
+        }
+    </style>
+}

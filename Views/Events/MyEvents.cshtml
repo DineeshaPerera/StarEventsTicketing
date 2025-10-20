@@ -1,0 +1,288 @@
+﻿@model StarEventsTicketing.Models.ViewModels.EventListViewModel
+@{
+    ViewData["Title"] = "My Events";
+}
+
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h1 class="h3 mb-1">My Events</h1>
+            <p class="text-muted mb-0">Manage your organized events and track their performance.</p>
+        </div>
+        <a href="@Url.Action("Create", "Events")" class="btn btn-primary">
+            <i class="fas fa-plus-circle"></i> Create New Event
+        </a>
+    </div>
+
+    <div class="row mb-4">
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-primary shadow h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
+                                Total Events
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">@Model.Events.Count()</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-calendar-alt fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-success shadow h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-success text-uppercase mb-1">
+                                Active Events
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">
+                                @Model.Events.Count(e => e.IsActive && e.EventDate > DateTime.Now)
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-play-circle fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-info shadow h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-info text-uppercase mb-1">
+                                Total Revenue
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">
+                                LKR @Model.Events.Sum(e => e.Bookings?.Where(b => b.Status == StarEventsTicketing.Models.Entities.BookingStatus.Confirmed).Sum(b => b.FinalAmount) ?? 0).ToString("N0")
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-dollar-sign fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-warning shadow h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-warning text-uppercase mb-1">
+                                Avg. Occupancy
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">
+                                @{
+                                    var activeEvents = Model.Events.Where(e => e.IsActive && e.TotalSeats > 0);
+                                    var avgOccupancy = activeEvents.Any() ?
+                                    activeEvents.Average(e => e.GetOccupancyRate()) : 0;
+                                }
+                                @avgOccupancy.ToString("N1")%
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-chart-pie fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow">
+        <div class="card-header bg-white py-3">
+            <h5 class="mb-0">
+                <i class="fas fa-list me-2"></i>My Events
+            </h5>
+        </div>
+        <div class="card-body">
+            @if (Model.Events.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Event</th>
+                                <th>Category</th>
+                                <th>Date & Time</th>
+                                <th>Venue</th>
+                                <th>Seats</th>
+                                <th>Status</th>
+                                <th>Revenue</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var eventItem in Model.Events)
+                            {
+                                var confirmedBookings = eventItem.Bookings?.Where(b => b.Status == StarEventsTicketing.Models.Entities.BookingStatus.Confirmed).ToList();
+                                var totalRevenue = confirmedBookings?.Sum(b => b.FinalAmount) ?? 0;
+                                var occupancyRate = eventItem.GetOccupancyRate();
+
+                                <tr>
+                                    <td>
+                                        <div>
+                                            <strong>@eventItem.Title</strong>
+                                            @if (!eventItem.IsActive)
+                                            {
+                                                <span class="badge bg-danger ms-1">Cancelled</span>
+                                            }
+                                        </div>
+                                        <small class="text-muted">Created: @eventItem.CreatedDate.ToString("MMM dd, yyyy")</small>
+                                    </td>
+                                    <td>
+                                        <span class="badge bg-secondary">@eventItem.Category</span>
+                                    </td>
+                                    <td>
+                                        <div>@eventItem.EventDate.ToString("MMM dd, yyyy")</div>
+                                        <small class="text-muted">@eventItem.EventDate.ToString("hh:mm tt")</small>
+                                    </td>
+                                    <td>@eventItem.Venue</td>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            <div class="flex-grow-1 me-2">
+                                                <div class="progress" style="height: 6px;">
+                                                    <div class="progress-bar @(occupancyRate > 80 ? "bg-warning" : "bg-success")"
+                                                         style="width: @occupancyRate%"
+                                                         title="@occupancyRate.ToString("N1")% occupied"></div>
+                                                </div>
+                                            </div>
+                                            <small class="text-nowrap">
+                                                @eventItem.AvailableSeats/@eventItem.TotalSeats
+                                            </small>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        @if (eventItem.IsActive)
+                                        {
+                                            if (eventItem.EventDate > DateTime.Now)
+                                            {
+                                                if (eventItem.AvailableSeats == 0)
+                                                {
+                                                    <span class="badge bg-warning">Sold Out</span>
+                                                }
+                                                else
+                                                {
+                                                    <span class="badge bg-success">Active</span>
+                                                }
+                                            }
+                                            else
+                                            {
+                                                <span class="badge bg-secondary">Completed</span>
+                                            }
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger">Cancelled</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        <strong>LKR @totalRevenue.ToString("N0")</strong>
+                                        <div class="text-muted small">
+                                            @(confirmedBookings?.Count ?? 0) bookings
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="btn-group btn-group-sm">
+                                            <a href="@Url.Action("Details", new { id = eventItem.Id })"
+                                               class="btn btn-outline-primary" title="View">
+                                                <i class="fas fa-eye"></i>
+                                            </a>
+                                            <a href="@Url.Action("Edit", new { id = eventItem.Id })"
+                                               class="btn btn-outline-secondary" title="Edit">
+                                                <i class="fas fa-edit"></i>
+                                            </a>
+                                            <a href="@Url.Action("SalesReport", new { id = eventItem.Id })"
+                                               class="btn btn-outline-info" title="Sales Report">
+                                                <i class="fas fa-chart-bar"></i>
+                                            </a>
+                                            @if (eventItem.IsActive && eventItem.EventDate > DateTime.Now)
+                                            {
+                                                <button type="button"
+                                                        class="btn btn-outline-danger"
+                                                        title="Cancel Event"
+                                                        data-bs-toggle="modal"
+                                                        data-bs-target="#cancelModal"
+                                                        data-event-id="@eventItem.Id"
+                                                        data-event-title="@eventItem.Title">
+                                                    <i class="fas fa-times"></i>
+                                                </button>
+                                            }
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="text-center py-5">
+                    <i class="fas fa-calendar-plus fa-4x text-muted mb-4"></i>
+                    <h4 class="text-muted">No events created yet</h4>
+                    <p class="text-muted mb-4">Start organizing your first event and reach your audience.</p>
+                    <a href="@Url.Action("Create")" class="btn btn-primary btn-lg">
+                        <i class="fas fa-plus-circle"></i> Create Your First Event
+                    </a>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="cancelModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Cancel Event</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>Are you sure you want to cancel <strong id="eventTitle"></strong>?</p>
+                <div class="alert alert-warning">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <strong>Important:</strong> This action cannot be undone. All pending bookings will be cancelled and customers will be notified.
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Keep Event</button>
+                <form id="cancelForm" method="post" asp-action="Cancel">
+                    <input type="hidden" name="id" id="eventId" />
+                    <button type="submit" class="btn btn-danger">Yes, Cancel Event</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var cancelModal = document.getElementById('cancelModal');
+            cancelModal.addEventListener('show.bs.modal', function(event) {
+                var button = event.relatedTarget;
+                var eventId = button.getAttribute('data-event-id');
+                var eventTitle = button.getAttribute('data-event-title');
+
+                document.getElementById('eventTitle').textContent = eventTitle;
+                document.getElementById('eventId').value = eventId;
+            });
+
+            var tooltipTriggerList = [].slice.call(document.querySelectorAll('[title]'));
+            var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+                return new bootstrap.Tooltip(tooltipTriggerEl);
+            });
+        });
+    </script>
+}

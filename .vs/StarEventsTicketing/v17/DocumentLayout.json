@@ -1,0 +1,1173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\StarEventsTicketing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\events\\myevents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\events\\myevents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\events\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\events\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\events\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\events\\_eventmanagementlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\events\\_eventmanagementlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\qrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\qrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\utilities\\mockpaymentgateway||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:utilities\\mockpaymentgateway||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\repositories\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:repositories\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\repositories\\eventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:repositories\\eventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\events\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\events\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\entities\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\reports\\basepaymentresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\reports\\basepaymentresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\promotionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\promotionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\reports\\eventsalesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\reports\\eventsalesreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\reports\\basereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\reports\\basereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\entities\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\entities\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\entities\\tickettype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\entities\\tickettype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\entities\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\entities\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\entities\\userloyaltypoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\entities\\userloyaltypoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\entities\\promotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\entities\\promotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\events\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\events\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\entities\\systemlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\entities\\systemlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\ipaymentgateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\ipaymentgateway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\repositories\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:repositories\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\iqrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\iqrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\stareventsticketing.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:stareventsticketing.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\views\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:views\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\ipromotionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\ipromotionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\repositories\\ipromotionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:repositories\\ipromotionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\repositories\\promotionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:repositories\\promotionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\services\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:services\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\reports\\bookingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\reports\\bookingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\repositories\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:repositories\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\repositories\\ieventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:repositories\\ieventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|c:\\projects\\stareventsticketing\\models\\entities\\bookingpromotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F15BD55F-8E45-4C04-A1A9-02DCD5B9A840}|StarEventsTicketing.csproj|solutionrelative:models\\entities\\bookingpromotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Home\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Dashboard.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Home\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Home\\Dashboard.cshtml",
+              "ViewState": "AgIAAPkAAAAAAAAAAAAQwEgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T07:00:00.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAhwC4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:26:33.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "Controllers\\EventsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:11:57.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_EventManagementLayout.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Events\\_EventManagementLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Events\\_EventManagementLayout.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Events\\_EventManagementLayout.cshtml",
+              "RelativeToolTip": "Views\\Events\\_EventManagementLayout.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAADEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T07:27:19.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Events\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Events\\Edit.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Events\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Events\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T07:18:54.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Events\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Events\\Index.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Events\\Index.cshtml",
+              "RelativeToolTip": "Views\\Events\\Index.cshtml",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAuwMIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T07:17:11.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:41:07.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MockPaymentGateway",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Utilities\\MockPaymentGateway",
+              "RelativeDocumentMoniker": "Utilities\\MockPaymentGateway",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Utilities\\MockPaymentGateway",
+              "RelativeToolTip": "Utilities\\MockPaymentGateway",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-18T13:06:52.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAApwC8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:44:48.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:25:28.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Profile.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T04:14:50.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T09:39:28.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\ChangePassword.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeToolTip": "Views\\Account\\ChangePassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T04:15:37.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyEvents.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Events\\MyEvents.cshtml",
+              "RelativeDocumentMoniker": "Views\\Events\\MyEvents.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Events\\MyEvents.cshtml",
+              "RelativeToolTip": "Views\\Events\\MyEvents.cshtml",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T07:26:09.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAwwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:15:44.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "Services\\ReportService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\ReportService.cs",
+              "RelativeToolTip": "Services\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:04:06.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAiwPsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:10:48.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QRService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\QRService.cs",
+              "RelativeDocumentMoniker": "Services\\QRService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\QRService.cs",
+              "RelativeToolTip": "Services\\QRService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:06:42.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "Services\\PaymentService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\PaymentService.cs",
+              "RelativeToolTip": "Services\\PaymentService.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAYwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:25:11.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\EventService.cs",
+              "RelativeDocumentMoniker": "Services\\EventService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\EventService.cs",
+              "RelativeToolTip": "Services\\EventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:56:57.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "Services\\BookingService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\BookingService.cs",
+              "RelativeToolTip": "Services\\BookingService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAANEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:58:09.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Repositories\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\PaymentRepository.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Repositories\\PaymentRepository.cs",
+              "RelativeToolTip": "Repositories\\PaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:51:52.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EventRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Repositories\\EventRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\EventRepository.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Repositories\\EventRepository.cs",
+              "RelativeToolTip": "Repositories\\EventRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:47:21.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:47:02.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABoAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T07:04:11.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookingRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Repositories\\BookingRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\BookingRepository.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Repositories\\BookingRepository.cs",
+              "RelativeToolTip": "Repositories\\BookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:50:53.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Events\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Events\\Details.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Events\\Details.cshtml",
+              "RelativeToolTip": "Views\\Events\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T07:19:32.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Services\\EmailService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\EmailService.cs",
+              "RelativeToolTip": "Services\\EmailService.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAMwN4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:08:13.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Services\\IEmailService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\IEmailService.cs",
+              "RelativeToolTip": "Services\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:56:29.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BaseReport.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Reports\\BaseReport.cs",
+              "RelativeDocumentMoniker": "Models\\Reports\\BaseReport.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Reports\\BaseReport.cs",
+              "RelativeToolTip": "Models\\Reports\\BaseReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:34:23.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\Booking.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Booking.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\Booking.cs",
+              "RelativeToolTip": "Models\\Entities\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:16:48.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BasePaymentResult.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Reports\\BasePaymentResult.cs",
+              "RelativeDocumentMoniker": "Models\\Reports\\BasePaymentResult.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Reports\\BasePaymentResult.cs",
+              "RelativeToolTip": "Models\\Reports\\BasePaymentResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:10:04.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "EventSalesReport.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Reports\\EventSalesReport.cs",
+              "RelativeDocumentMoniker": "Models\\Reports\\EventSalesReport.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Reports\\EventSalesReport.cs",
+              "RelativeToolTip": "Models\\Reports\\EventSalesReport.cs",
+              "ViewState": "AgIAAPUAAAAAAAAAAAA1wAMBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:33:57.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:13:47.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PromotionService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\PromotionService.cs",
+              "RelativeDocumentMoniker": "Services\\PromotionService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\PromotionService.cs",
+              "RelativeToolTip": "Services\\PromotionService.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAAwPsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:05:35.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T08:26:47.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAwGAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:14:50.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\Ticket.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Ticket.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\Ticket.cs",
+              "RelativeToolTip": "Models\\Entities\\Ticket.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:01:44.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TicketType.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\TicketType.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\TicketType.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\TicketType.cs",
+              "RelativeToolTip": "Models\\Entities\\TicketType.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:38:30.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\Event.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Event.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\Event.cs",
+              "RelativeToolTip": "Models\\Entities\\Event.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T07:09:26.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UserLoyaltyPoints.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\UserLoyaltyPoints.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\UserLoyaltyPoints.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\UserLoyaltyPoints.cs",
+              "RelativeToolTip": "Models\\Entities\\UserLoyaltyPoints.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:39:59.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IBookingService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\IBookingService.cs",
+              "RelativeDocumentMoniker": "Services\\IBookingService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\IBookingService.cs",
+              "RelativeToolTip": "Services\\IBookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:54:37.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Payment.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\Payment.cs",
+              "RelativeToolTip": "Models\\Entities\\Payment.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA6wCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:18:12.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Events\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Events\\Create.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Events\\Create.cshtml",
+              "RelativeToolTip": "Views\\Events\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T07:18:15.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Promotion.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\Promotion.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Promotion.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\Promotion.cs",
+              "RelativeToolTip": "Models\\Entities\\Promotion.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:20:22.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "SystemLog.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\SystemLog.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\SystemLog.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\SystemLog.cs",
+              "RelativeToolTip": "Models\\Entities\\SystemLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:40:27.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\ViewModels\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\ViewModels\\DashboardViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:41:32.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:41:30.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\User.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\User.cs",
+              "RelativeToolTip": "Models\\Entities\\User.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowDwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:34:20.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T04:02:14.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAAUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T03:56:15.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:45:38.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "StarEventsTicketing.csproj",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\StarEventsTicketing.csproj",
+              "RelativeDocumentMoniker": "StarEventsTicketing.csproj",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\StarEventsTicketing.csproj",
+              "RelativeToolTip": "StarEventsTicketing.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T04:25:02.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "IQRService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\IQRService.cs",
+              "RelativeDocumentMoniker": "Services\\IQRService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\IQRService.cs",
+              "RelativeToolTip": "Services\\IQRService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:56:06.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IPaymentGateway.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\IPaymentGateway.cs",
+              "RelativeDocumentMoniker": "Services\\IPaymentGateway.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\IPaymentGateway.cs",
+              "RelativeToolTip": "Services\\IPaymentGateway.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T04:37:55.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IPaymentRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Repositories\\IPaymentRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IPaymentRepository.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Repositories\\IPaymentRepository.cs",
+              "RelativeToolTip": "Repositories\\IPaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:43:46.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T04:02:36.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T04:10:44.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Views\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Views\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T03:56:25.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAowFsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:15:17.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IPromotionService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\IPromotionService.cs",
+              "RelativeDocumentMoniker": "Services\\IPromotionService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\IPromotionService.cs",
+              "RelativeToolTip": "Services\\IPromotionService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:55:36.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IPromotionRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Repositories\\IPromotionRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IPromotionRepository.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Repositories\\IPromotionRepository.cs",
+              "RelativeToolTip": "Repositories\\IPromotionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:44:09.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "PromotionRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Repositories\\PromotionRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\PromotionRepository.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Repositories\\PromotionRepository.cs",
+              "RelativeToolTip": "Repositories\\PromotionRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwBIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:52:15.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "IEventService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\IEventService.cs",
+              "RelativeDocumentMoniker": "Services\\IEventService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\IEventService.cs",
+              "RelativeToolTip": "Services\\IEventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:54:13.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IReportService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\IReportService.cs",
+              "RelativeDocumentMoniker": "Services\\IReportService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\IReportService.cs",
+              "RelativeToolTip": "Services\\IReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:55:19.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Services\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "Services\\IPaymentService.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Services\\IPaymentService.cs",
+              "RelativeToolTip": "Services\\IPaymentService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:54:58.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "BookingResult.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Reports\\BookingResult.cs",
+              "RelativeDocumentMoniker": "Models\\Reports\\BookingResult.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Reports\\BookingResult.cs",
+              "RelativeToolTip": "Models\\Reports\\BookingResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:23:09.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "IBookingRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Repositories\\IBookingRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IBookingRepository.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Repositories\\IBookingRepository.cs",
+              "RelativeToolTip": "Repositories\\IBookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:42:10.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IEventRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Repositories\\IEventRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IEventRepository.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Repositories\\IEventRepository.cs",
+              "RelativeToolTip": "Repositories\\IEventRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:41:51.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "BookingPromotion.cs",
+              "DocumentMoniker": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\BookingPromotion.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\BookingPromotion.cs",
+              "ToolTip": "C:\\Projects\\StarEventsTicketing\\Models\\Entities\\BookingPromotion.cs",
+              "RelativeToolTip": "Models\\Entities\\BookingPromotion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:39:36.623Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1742,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

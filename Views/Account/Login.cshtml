@@ -1,0 +1,275 @@
+﻿@model StarEventsTicketing.Models.ViewModels.LoginViewModel
+
+@{
+    ViewData["Title"] = "Login";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var returnUrl = ViewData["ReturnUrl"] as string ?? Model.ReturnUrl;
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-lg">
+            <div class="card-header bg-primary text-white text-center">
+                <h3 class="card-title mb-0">
+                    <i class="fas fa-sign-in-alt me-2"></i>Login to StarEvents
+                </h3>
+            </div>
+            <div class="card-body p-4">
+                @if (TempData["Success"] != null)
+                {
+                    <div class="alert alert-success alert-dismissible fade show" role="alert">
+                        <i class="fas fa-check-circle me-2"></i>@TempData["Success"]
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                }
+
+                @if (TempData["Error"] != null)
+                {
+                    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                        <i class="fas fa-exclamation-circle me-2"></i>@TempData["Error"]
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                }
+
+                <form id="loginForm" method="post" asp-action="Login" asp-route-returnUrl="@Model.ReturnUrl">
+                    @Html.AntiForgeryToken()
+
+                    <div class="mb-3">
+                        <label asp-for="Email" class="form-label">
+                            <i class="fas fa-envelope me-2 text-primary"></i>Email Address
+                        </label>
+                        <input asp-for="Email" class="form-control form-control-lg"
+                               placeholder="Enter your email address" autocomplete="email" />
+                        <span asp-validation-for="Email" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Password" class="form-label">
+                            <i class="fas fa-lock me-2 text-primary"></i>Password
+                        </label>
+                        <div class="input-group">
+                            <input asp-for="Password" type="password" class="form-control form-control-lg"
+                                   placeholder="Enter your password" autocomplete="current-password" id="passwordField" />
+                            <button type="button" class="btn btn-outline-secondary" id="togglePassword">
+                                <i class="fas fa-eye" id="passwordIcon"></i>
+                            </button>
+                        </div>
+                        <span asp-validation-for="Password" class="text-danger small"></span>
+                    </div>
+
+                    <div class="d-grid gap-2 mb-3">
+                        <button type="submit" class="btn btn-primary btn-lg" id="loginButton">
+                            <i class="fas fa-sign-in-alt me-2"></i>Login
+                            <span class="spinner-border spinner-border-sm ms-2 d-none" id="loginSpinner"></span>
+                        </button>
+                    </div>
+
+                    <div class="text-center">
+                        <p class="mb-0">Don't have an account?</p>
+                        <a href="@Url.Action("Register", "Account")" class="btn btn-outline-primary btn-sm mt-2">
+                            <i class="fas fa-user-plus me-1"></i>Create New Account
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+@section Scripts {
+        <script>
+            $(document).ready(function () {
+                $('#togglePassword').click(function () {
+                    const passwordField = $('#passwordField');
+                    const passwordIcon = $('#passwordIcon');
+
+                    if (passwordField.attr('type') === 'password') {
+                        passwordField.attr('type', 'text');
+                        passwordIcon.removeClass('fa-eye').addClass('fa-eye-slash');
+                    } else {
+                        passwordField.attr('type', 'password');
+                        passwordIcon.removeClass('fa-eye-slash').addClass('fa-eye');
+                    }
+                });
+
+                $('#loginForm').submit(function (e) {
+                    const loginButton = $('#loginButton');
+                    const loginSpinner = $('#loginSpinner');
+
+                    loginButton.prop('disabled', true);
+                    loginSpinner.removeClass('d-none');
+
+                 
+                });
+
+              
+                $('#Email').focus();
+
+             
+                $('#loginForm input').keypress(function (e) {
+                    if (e.which === 13) { 
+                        $('#loginForm').submit();
+                    }
+                });
+
+                $('code').click(function () {
+                    const email = $(this).text().trim();
+                    $('#Email').val(email);
+                    $('#Password').val('Password123!');
+                    $('#Email').focus();
+                });
+            });
+
+            function validateForm() {
+                const email = $('#Email').val();
+                const password = $('#Password').val();
+                const emailRegex = /^[^\s@@]+@@[^\s@@]+\.[^\s@@]+$/;
+
+                if (!email) {
+                    showValidationError('Email is required');
+                    return false;
+                }
+
+                if (!emailRegex.test(email)) {
+                    showValidationError('Please enter a valid email address');
+                    return false;
+                }
+
+                if (!password) {
+                    showValidationError('Password is required');
+                    return false;
+                }
+
+                if (password.length < 6) {
+                    showValidationError('Password must be at least 6 characters long');
+                    return false;
+                }
+
+                return true;
+            }
+
+            function showValidationError(message) {
+                $('.validation-alert').remove();
+
+                const alertHtml = `
+                    <div class="alert alert-warning alert-dismissible fade show validation-alert" role="alert">
+                        <i class="fas fa-exclamation-triangle me-2"></i>${message}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                `;
+
+                $('#loginForm').prepend(alertHtml);
+            }
+        </script>
+
+        <style>
+            .card {
+                border: none;
+                border-radius: 15px;
+            }
+
+            .card-header {
+                border-radius: 15px 15px 0 0 !important;
+                padding: 1.5rem;
+            }
+
+            .form-control {
+                border-radius: 10px;
+                border: 2px solid #e9ecef;
+                transition: all 0.3s ease;
+            }
+
+                .form-control:focus {
+                    border-color: #0d6efd;
+                    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+                }
+
+            .btn {
+                border-radius: 10px;
+                font-weight: 600;
+                transition: all 0.3s ease;
+            }
+
+            .btn-primary {
+                background: linear-gradient(45deg, #0d6efd, #0dcaf0);
+                border: none;
+            }
+
+                .btn-primary:hover {
+                    transform: translateY(-2px);
+                    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+                }
+
+            .input-group-text {
+                border-radius: 0 10px 10px 0;
+                border: 2px solid #e9ecef;
+                border-left: none;
+                background-color: #fff;
+            }
+
+            .form-check-input:checked {
+                background-color: #0d6efd;
+                border-color: #0d6efd;
+            }
+
+            code {
+                cursor: pointer;
+                padding: 2px 6px;
+                border-radius: 4px;
+                background-color: #f8f9fa;
+                border: 1px solid #e9ecef;
+                transition: all 0.2s ease;
+            }
+
+                code:hover {
+                    background-color: #e9ecef;
+                    border-color: #0d6efd;
+                }
+
+            .alert {
+                border-radius: 10px;
+                border: none;
+            }
+
+            @@media (max-width: 576px) {
+                .card-body {
+                    padding: 1.5rem;
+                }
+
+                .btn-lg {
+                    padding: 0.75rem 1.5rem;
+                    font-size: 1rem;
+                }
+            }
+
+            .form-group {
+                animation: fadeInUp 0.5s ease;
+            }
+
+            @@keyframes fadeInUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(20px);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+            .btn:disabled {
+                opacity: 0.7;
+                cursor: not-allowed;
+            }
+
+            .btn-outline-dark:hover {
+                background-color: #343a40;
+                color: white;
+            }
+
+            .btn-outline-primary:hover {
+                background-color: #0d6efd;
+                color: white;
+            }
+        </style>
+}

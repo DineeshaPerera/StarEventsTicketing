@@ -1,0 +1,166 @@
+﻿using StarEventsTicketing.Models.Reports;
+using StarEventsTicketing.Models.ViewModels;
+using StarEventsTicketing.Services;
+
+namespace StarEventsTicketing.Utilities
+{
+    public class MockPaymentGateway : IPaymentGateway
+    {
+        private readonly IConfiguration _configuration;
+        private readonly ILogger<MockPaymentGateway> _logger;
+
+        public string GatewayName => "MockPaymentGateway";
+        public bool IsAvailable => true;
+
+        public MockPaymentGateway(IConfiguration configuration, ILogger<MockPaymentGateway> logger)
+        {
+            _configuration = configuration;
+            _logger = logger;
+        }
+
+        public async Task<PaymentGatewayResult> ProcessPaymentAsync(PaymentRequest request)
+        {
+            try
+            {
+                await Task.Delay(1000);
+
+                if (request?.CardNumber?.EndsWith("1111") == true)
+                {
+                    return new PaymentGatewayResult
+                    {
+                        Success = false,
+                        ErrorMessage = "Insufficient funds",
+                        ErrorCode = "INSUFFICIENT_FUNDS"
+                    };
+                }
+
+                if (request?.CardNumber?.EndsWith("2222") == true)
+                {
+                    return new PaymentGatewayResult
+                    {
+                        Success = false,
+                        ErrorMessage = "Card declined",
+                        ErrorCode = "CARD_DECLINED"
+                    };
+                }
+
+                var transactionId = "MOCK_" + Guid.NewGuid().ToString("N").ToUpper();
+
+                return new PaymentGatewayResult
+                {
+                    Success = true,
+                    TransactionId = transactionId,
+                    GatewayReference = transactionId,
+                    ResponseCode = "00",
+                    ResponseMessage = "APPROVED",
+                    Amount = request.Amount,
+                    Currency = request.Currency,
+                    SettlementDate = DateTime.Now.AddDays(2)
+                };
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error processing payment through mock gateway");
+                return new PaymentGatewayResult
+                {
+                    Success = false,
+                    ErrorMessage = "Payment gateway error",
+                    ErrorCode = "GATEWAY_ERROR"
+                };
+            }
+        }
+
+        public async Task<PaymentGatewayResult> VerifyPaymentAsync(string transactionId)
+        {
+            try
+            {
+                await Task.Delay(500);
+
+                if (transactionId.StartsWith("MOCK_"))
+                {
+                    return new PaymentGatewayResult
+                    {
+                        Success = true,
+                        TransactionId = transactionId,
+                        ResponseCode = "00",
+                        ResponseMessage = "VERIFIED",
+                        Amount = 1000.00m,
+                        Currency = "LKR"
+                    };
+                }
+
+                return new PaymentGatewayResult
+                {
+                    Success = false,
+                    ErrorMessage = "Transaction not found",
+                    ErrorCode = "NOT_FOUND"
+                };
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error verifying payment {TransactionId}", transactionId);
+                return new PaymentGatewayResult
+                {
+                    Success = false,
+                    ErrorMessage = "Verification failed",
+                    ErrorCode = "VERIFICATION_FAILED"
+                };
+            }
+        }
+
+        public async Task<RefundGatewayResult> ProcessRefundAsync(string originalTransactionId, decimal amount, string reason)
+        {
+            try
+            {
+                await Task.Delay(800);
+
+                if (originalTransactionId.StartsWith("MOCK_"))
+                {
+                    return new RefundGatewayResult
+                    {
+                        Success = true,
+                        RefundTransactionId = "REFUND_" + Guid.NewGuid().ToString("N").ToUpper(),
+                        Message = "Refund processed successfully"
+                    };
+                }
+
+                return new RefundGatewayResult
+                {
+                    Success = false,
+                    Message = "Original transaction not found"
+                };
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error processing refund for {TransactionId}", originalTransactionId);
+                return new RefundGatewayResult
+                {
+                    Success = false,
+                    Message = "Refund processing failed"
+                };
+            }
+        }
+
+        public async Task<bool> ValidateCredentialsAsync()
+        {
+            await Task.Delay(100);
+            var apiKey = _configuration["PaymentSettings:ApiKey"];
+            return !string.IsNullOrEmpty(apiKey);
+        }
+
+        Task<PaymentResult> IPaymentGateway.ProcessPaymentAsync(PaymentRequest request)
+        {
+            throw new NotImplementedException();
+        }
+
+        Task<PaymentResult> IPaymentGateway.VerifyPaymentAsync(string transactionId)
+        {
+            throw new NotImplementedException();
+        }
+
+        Task<RefundResult> IPaymentGateway.ProcessRefundAsync(string originalTransactionId, decimal amount, string reason)
+        {
+            throw new NotImplementedException();
+        }
+    }
+}
